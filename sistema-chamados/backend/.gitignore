@@ -1,0 +1,4 @@
+node_modules/
+frontend/dist/
+backend/database.sqlite
+.DS_Store
